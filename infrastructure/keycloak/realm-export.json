@@ -1,0 +1,43 @@
+{
+  "id": "parklend",
+  "realm": "parklend",
+  "enabled": true,
+  "clients": [
+    {
+      "clientId": "parklend-frontend",
+      "enabled": true,
+      "publicClient": true,
+      "directAccessGrantsEnabled": true,
+      "standardFlowEnabled": true,
+      "redirectUris": ["http://localhost:5173/*", "http://localhost:3000/*"],
+      "webOrigins": ["+"]
+    }
+  ],
+  "users": [
+    {
+      "username": "renter",
+      "enabled": true,
+      "email": "renter@parklend.com",
+      "firstName": "Test",
+      "lastName": "Renter",
+      "credentials": [{"type": "password", "value": "password", "temporary": false}],
+      "realmRoles": ["ROLE_RENTER"]
+    },
+    {
+      "username": "owner",
+      "enabled": true,
+      "email": "owner@parklend.com",
+      "firstName": "Test",
+      "lastName": "Owner",
+      "credentials": [{"type": "password", "value": "password", "temporary": false}],
+      "realmRoles": ["ROLE_OWNER"]
+    }
+  ],
+  "roles": {
+    "realm": [
+      {"name": "ROLE_RENTER"},
+      {"name": "ROLE_OWNER"},
+      {"name": "ROLE_ADMIN"}
+    ]
+  }
+}
